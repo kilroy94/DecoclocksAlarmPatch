@@ -1,0 +1,14 @@
+{
+  "alarm": "Alarm",
+  "enable-alarm": "Enable alarm",
+  "alarm-hour": "Alarm hour",
+  "alarm-minute": "Alarm minute",
+  "alarm-sound-radius": "Audible radius (blocks)",
+  "alarm-chime-count": "Number of chimes",
+  "alarm-24-hour-time": "24-hour in-game time",
+  "save-alarm": "Save alarm",
+  "disable-alarm": "Disable alarm",
+  "alarm-disabled": "Alarm disabled",
+  "invalid-alarm-time": "Invalid alarm time",
+  "alarm-saved": "Alarm saved"
+}

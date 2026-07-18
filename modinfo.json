@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modId": "decoclockalarmspatch",
+  "name": "Decoclocks Alarm Patch",
+  "authors": [ "Kilroy" ],
+  "description": "Adds audible alarms to clocks from DecoclocksRevival.",
+  "version": "1.2.2",
+  "dependencies": {
+    "game": "1.22.2",
+    "decoclockrevival": "1.22.2"
+  }
+}

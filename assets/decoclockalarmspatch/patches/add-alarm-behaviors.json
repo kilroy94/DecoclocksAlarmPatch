@@ -1,0 +1,26 @@
+[
+  {
+    "file": "decoclockrevival:blocktypes/clockwork.json",
+    "op": "add",
+    "path": "/entityBehaviors",
+    "value": [ { "name": "DecoClockAlarm" } ]
+  },
+  {
+    "file": "decoclockrevival:blocktypes/wallclock.json",
+    "op": "add",
+    "path": "/entityBehaviors",
+    "value": [ { "name": "DecoClockAlarm" } ]
+  },
+  {
+    "file": "decoclockrevival:blocktypes/cuckooclock.json",
+    "op": "add",
+    "path": "/entityBehaviors",
+    "value": [ { "name": "DecoClockAlarm" } ]
+  },
+  {
+    "file": "decoclockrevival:blocktypes/grandfatherclock.json",
+    "op": "add",
+    "path": "/entityBehaviors",
+    "value": [ { "name": "DecoClockAlarm" } ]
+  }
+]
