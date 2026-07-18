@@ -1,6 +1,6 @@
 # Decoclocks Alarm Patch
 
-An add-on for [DecoclocksRevival](https://mods.vintagestory.at/decoclocks) that adds audible alarms.
+An add-on for [DecoclocksRevival](https://mods.vintagestory.at/decoclocksrevival) that adds audible alarms.
 
 ## Using alarms
 
